@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "mffcmm-c",
+	"version": "${version}",
+	"name": "MFFCMM-C",
+	"description": "client mod-little cheat about simple fly just 4fun",
+	"authors": [
+		"yud0o0"
+	],
+	"contact": {
+		"sources": "https://github.com/yud0o0/MFFCMM-C",
+	},
+	"license": "MIT",
+	"icon": "assets/mffcmm-c/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.mffcmmc.MFFCMMC"
+		],
+		"client": [
+			"com.mffcmmc.MFFCMMCClient"
+		],
+		"fabric-datagen": [
+			"com.mffcmmc.MFFCMMCDataGenerator"
+		]
+	},
+	"mixins": [
+		"mffcmm-c.mixins.json",
+		{
+			"config": "mffcmm-c.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
